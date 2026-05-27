@@ -1,6 +1,6 @@
 {
-  "name": "Aether NexTech Showcase",
-  "description": "A high-end, immersive glassmospheric landing page for a premium 3C technology company, featuring cybernetic visuals, interactive specs, and minimalist elegant dark aesthetics.",
+  "name": "GMIC AI",
+  "description": "GMIC AI builds practical communication hardware for voice, calls, and workflow signals — from device trial and controlled pilot to ODM/OEM production.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
