@@ -1,0 +1,6 @@
+{
+  "name": "Aether NexTech Showcase",
+  "description": "A high-end, immersive glassmospheric landing page for a premium 3C technology company, featuring cybernetic visuals, interactive specs, and minimalist elegant dark aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
